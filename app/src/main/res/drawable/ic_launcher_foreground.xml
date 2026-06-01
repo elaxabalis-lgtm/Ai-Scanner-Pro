@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Scanner Blue Gradient Rounded Box base representation -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M34,24 L74,24 C78.4,24 82,27.6 82,32 L82,72 C82,76.4 78.4,80 74,80 L34,80 C29.6,80 26,76.4 26,72 L26,32 C26,27.6 29.6,24 34,24 Z" />
+    <!-- App Logo Top bar metal clip representation -->
+    <path
+        android:fillColor="#0D61FF"
+        android:pathData="M38,32 L70,32 C71.1,32 72,32.9 72,34 C72,35.1 71.1,36 70,36 L38,36 C36.9,36 36,35.1 36,34 C36,32.9 36.9,32 38,32 Z" />
+    <!-- Clean white visual sheet overlay -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,44 L70,44 C71.1,44 72,44.9 72,46 L72,66 C72,67.1 71.1,68 70,68 L38,68 C36.9,68 36,67.1 36,66 L36,46 C36,44.9 36.9,44 38,44 Z" />
+    <!-- Horizontal laser sheet text lines -->
+    <path
+        android:fillColor="#0D61FF"
+        android:pathData="M42,50 L66,50 C66.6,50 67,50.4 67,51 C67,51.6 66.6,52 66,52 L42,52 C41.4,52 41,51.6 41,51 C41,50.4 41.4,50 42,50 Z M42,56 L60,56 C60.6,56 61,56.4 61,57 C61,57.6 60.6,58 60,58 L42,58 C41.4,58 41,57.6 41,57 C41,56.4 41.4,56 42,56 Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "AI Scanner Pro",
+  "description": "An all-in-one AI-powered document scanner, OCR reader, PDF tools, digital signatures, and Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
